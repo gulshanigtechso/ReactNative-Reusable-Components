@@ -1,4 +1,4 @@
-package com.rnreusablecomponents
+package com.FoodApp
 
 import android.app.Application
 import com.facebook.react.PackageList
